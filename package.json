@@ -1,0 +1,21 @@
+{
+  "name": "bloodborne-browser",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "codegen": "node tools/recompiler.mjs && node tools/game-code.mjs prepare",
+    "compile": "node tools/game-code.mjs compile",
+    "link": "node tools/build.mjs shadps4_fast forecast_shaders",
+    "forecast": "node tools/forecast/forecast.mjs && node tools/forecast/prebuild.mjs",
+    "play": "node tools/play.mjs",
+    "test": "node tools/test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.2"
+  }
+}

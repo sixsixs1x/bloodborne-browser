@@ -1,0 +1,55 @@
+bloodborne-browser
+Copyright 2026-2027 sixsixs1x
+
+bloodborne-browser is free software: you can redistribute it and/or modify it
+under the terms of the GNU General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. It comes without any warranty. See LICENSE.
+
+No game file and no generated game code is included in this repository.
+Bloodborne belongs to Sony Interactive Entertainment. This project is not
+affiliated with Sony Interactive Entertainment or FromSoftware.
+
+The files in engine/ are modified copies of files from the projects below, one
+folder for each project. They were modified for bloodborne-browser in 2026 and
+2027 and keep their own licenses and copyright notices. upstream.json names the
+exact commits they come from.
+
+-------------------------------------------------------------------------------
+shadPS4
+https://github.com/shadps4-emu/shadPS4
+GPL-2.0-or-later. Copyright shadPS4 Emulator Project.
+
+The PS4 around the game: loader, kernel, system libraries, shader recompiler
+and graphics command processor.
+
+-------------------------------------------------------------------------------
+shadps4_emscripten
+https://github.com/Shubin123/shadps4_emscripten
+GPL-2.0-or-later.
+
+The browser port of shadPS4, with its x86-64 interpreter and WebGPU renderer.
+It includes part of Paleblood (https://github.com/Yharnam-Hunters/Paleblood),
+GPL-2.0-or-later, which is switched off here.
+
+-------------------------------------------------------------------------------
+bloodborne-recomp
+https://github.com/bloodborne-native/bloodborne-recomp
+GPL-3.0-or-later.
+
+The recompiler that turns the game's code into C.
+
+-------------------------------------------------------------------------------
+bbcpu
+https://github.com/bloodborne-native/bbcpu
+MPL-2.0. The files in engine/bbcpu stay under the Mozilla Public License 2.0,
+https://mozilla.org/MPL/2.0/.
+
+The x86-64 interpreter and the runtime of the recompiled code.
+
+-------------------------------------------------------------------------------
+Downloaded for the build, not included here
+
+Zydis and Zycore (MIT), Emscripten (MIT and NCSA), SDL and zlib (zlib license),
+FreeType (FreeType License), libpng (libpng license), playwright-core
+(Apache-2.0), and shadPS4's submodules under their own licenses.
